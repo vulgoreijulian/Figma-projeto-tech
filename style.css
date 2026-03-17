@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #051a2b; /* Azul bem escuro de fundo */
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background-overlay {
+    background: radial-gradient(circle at center, #0a3d62 0%, #051a2b 100%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    font-weight: 900;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: left;
+}
+
+.text-side {
+    flex: 1;
+}
+
+.main-title {
+    font-family: 'Permanent Marker', cursive; /* Estilo pincel/manual */
+    font-size: 4rem;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+.features {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.example {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Miniaturas na parte inferior esquerda com as imagens */
+.small-thumbs {
+    display: flex;
+    gap: 20px;
+}
+
+.thumb {
+    width: 80px;
+    height: 80px;
+    border: 1px solid #444;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Imagem da Mente Imaginando Comida */
+.thumb-1 {
+    background-image: url('https://googleusercontent.com/image_generation_content/1');
+}
+
+/* Imagem dos Sinais Neurais */
+.thumb-2 {
+    background-image: url('https://googleusercontent.com/image_generation_content/2');
+}
+
+/* Lado da imagem principal - Maçã Tecnológica */
+.image-side {
+    flex: 1;
+}
+
+.main-apple-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-image: url('https://googleusercontent.com/image_generation_content/0');
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #333;
+    box-shadow: 0 0 30px rgba(0, 150, 255, 0.4); /* Aumentei um pouco o brilho do neon */
+    border-radius: 10px; /* Um leve arredondado para combinar com a maçã */
+}
+
+.footer {
+    margin-top: 50px;
+    font-size: 1.2rem;
+}
+
+/* Responsividade simples para telas menores */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+    }
+    .text-side {
+        text-align: center;
+    }
+    .small-thumbs {
+        justify-content: center;
+    }
+    .main-apple-img {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
